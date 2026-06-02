@@ -1,0 +1,90 @@
+/* assets/custom.css — AI Economy Market Intelligence Dashboard */
+
+/* ── Base reset ── */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #0A0A0A;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ── Tab bar: strip Dash defaults, keep underline-only indicator ── */
+.dash-tabs {
+    border-bottom: 0.5px solid #E5E7EB !important;
+    box-shadow: none !important;
+}
+
+.dash-tab {
+    border: none !important;
+    border-bottom: 2px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background-color: white !important;
+}
+
+.dash-tab--selected {
+    border: none !important;
+    border-bottom: 2px solid #1A1A2E !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background-color: white !important;
+}
+
+.dash-tab:hover {
+    color: #0A0A0A !important;
+    background-color: #F8F9FA !important;
+}
+
+/* Tab content area background */
+.tab-content {
+    background-color: #F8F9FA !important;
+}
+
+/* ── Dropdown control sizing ── */
+.Select-control {
+    font-size: 13px !important;
+}
+.Select-menu-outer {
+    font-size: 13px !important;
+}
+
+/* ── DataTable: strip all outer borders, keep only horizontal dividers ── */
+.dash-table-container {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.dash-spreadsheet-container {
+    border: none !important;
+}
+
+.dash-spreadsheet td,
+.dash-spreadsheet th {
+    border-left: none !important;
+    border-right: none !important;
+    border-top: none !important;
+}
+
+/* ── RadioItems ── */
+.dash-radio-items label {
+    cursor: pointer;
+    font-size: 14px;
+}
+.dash-radio-items label:hover {
+    color: #0A0A0A !important;
+}
+
+/* ── Plotly modebar: hide ── */
+.js-plotly-plot .plotly .modebar {
+    display: none !important;
+}
+
+/* ── Comp table: checked radio underline (active layer filter) ── */
+#comps-layer-filter input[type='radio']:checked + label {
+    font-weight: 700;
+    color: #0A0A0A;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
